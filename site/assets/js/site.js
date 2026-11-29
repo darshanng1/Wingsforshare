@@ -78,7 +78,12 @@
     drop.addEventListener('mouseenter', function () {
       if (window.innerWidth > 900) { drop.setAttribute('data-open', 'true'); btn.setAttribute('aria-expanded', 'true'); }
     });
-    drop.addEventListener('mouseleave', function () { if (window.innerWidth > 900) close(); });
+    var t;
+    drop.addEventListener('mouseleave', function () {
+      if (window.innerWidth <= 900) return;
+      t = setTimeout(close, 140);
+    });
+    drop.addEventListener('mouseenter', function () { clearTimeout(t); });
     doc.addEventListener('click', function (e) { if (!drop.contains(e.target)) close(); });
     doc.addEventListener('keydown', function (e) { if (e.key === 'Escape') close(); });
   });

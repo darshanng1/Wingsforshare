@@ -1127,3 +1127,11 @@ a.card:hover .card-foot .arr { transform: translate(3px, -3px); }
   .mcta .mcta-call { flex: 0 0 44%; background: #fff; border: 1px solid rgba(0,0,0,.16); color: #12100c; }
   body { padding-bottom: 68px; }
 }
+
+
+/* hover bridge: the panel sits 12px below the trigger — cover the gap */
+.drop-panel::before {
+  content: "";
+  position: absolute;
+  left: 0; right: 0; top: -14px; height: 14px;
+}
