@@ -1112,3 +1112,18 @@ a.card:hover .card-foot .arr { transform: translate(3px, -3px); }
 .cmp tbody tr:last-child td { border-bottom: 0; }
 .cmp td:first-child { font-weight: 600; color: #1c1a16; }
 .cmp td:nth-child(2) { color: #14603f; }
+
+
+/* mobile sticky CTA — conversion aid, hidden on desktop */
+.mcta { display: none; }
+@media (max-width: 640px) {
+  .mcta {
+    display: flex; position: fixed; left: 0; right: 0; bottom: 0; z-index: 60;
+    gap: 8px; padding: 10px 12px calc(10px + env(safe-area-inset-bottom));
+    background: rgba(255,255,255,.96); backdrop-filter: blur(10px);
+    border-top: 1px solid rgba(0,0,0,.10);
+  }
+  .mcta a { flex: 1; justify-content: center; font-size: .92rem; padding: 12px 10px; border-radius: 10px; }
+  .mcta .mcta-call { flex: 0 0 44%; background: #fff; border: 1px solid rgba(0,0,0,.16); color: #12100c; }
+  body { padding-bottom: 68px; }
+}
