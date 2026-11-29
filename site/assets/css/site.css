@@ -1174,3 +1174,26 @@ a.card:hover .card-foot .arr { transform: translate(3px, -3px); }
 .showcase .meta h3 { font-size:1.02rem; margin:0 0 4px; letter-spacing:-.01em; }
 .showcase .meta p { font-size:.84rem; color:#6b6455; margin:0; }
 @media (max-width:900px){ .showcase { grid-template-columns:1fr; } }
+
+
+/* services bento */
+@media (min-width: 900px) {
+  .svc-grid { grid-template-columns: repeat(3, 1fr); align-items: stretch; }
+  .svc-grid > .card:first-child {
+    grid-column: span 2;
+    grid-row: span 2;
+    background: linear-gradient(155deg, #0d2b1f 0%, #17513a 55%, #1c6b47 100%);
+    border-color: transparent;
+    color: #f4f8f5;
+    padding: 34px 34px 30px;
+  }
+  .svc-grid > .card:first-child h3 { font-size: 1.85rem; letter-spacing: -.02em; margin: 10px 0 8px; }
+  .svc-grid > .card:first-child .card-num { color: rgba(244,248,245,.62); }
+  .svc-grid > .card:first-child p { color: rgba(244,248,245,.80); font-size: 1.02rem; max-width: 46ch; }
+  .svc-grid > .card:first-child .card-foot { color: #f4f8f5; border-color: rgba(255,255,255,.22); }
+  .svc-grid > .card:first-child .card-foot .arr { background: rgba(255,255,255,.14); }
+}
+
+/* prevent horizontal scroll from tickers and wide grids */
+html, body { overflow-x: clip; }
+@supports not (overflow: clip) { html, body { overflow-x: hidden; } }
