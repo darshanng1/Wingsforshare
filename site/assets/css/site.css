@@ -262,9 +262,9 @@ hr { border: 0; border-top: 1px solid var(--line); margin: 0; }
 }
 .brand { display: flex; align-items: center; gap: 10px; flex: none; }
 .brand img { height: 40px; width: auto; }
-.logo-on-light { display: none; }
-[data-theme="light"] .logo-on-dark { display: none; }
-[data-theme="light"] .logo-on-light { display: block; }
+.logo-on-dark { display: none; }
+[data-theme="dark"] .logo-on-dark { display: block; }
+[data-theme="dark"] .logo-on-light { display: none; }
 
 .nav { display: flex; align-items: center; gap: 4px; margin-left: 18px; }
 .nav > a,
