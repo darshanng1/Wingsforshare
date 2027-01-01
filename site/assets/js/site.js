@@ -134,24 +134,44 @@
     }
   }
 
-  /* ---------- Filters ---------- */
+  /* ---------- Filters & live search ---------- */
   doc.querySelectorAll('[data-filter-group]').forEach(function (group) {
+    var scope = group.closest('[data-filter-root]') || doc;
     var buttons = group.querySelectorAll('[data-filter]');
-    var items = doc.querySelectorAll('[data-filter-item]');
-    var counter = doc.querySelector('[data-filter-count]');
+    var items = scope.querySelectorAll('[data-filter-item]');
+    var counter = scope.querySelector('[data-filter-count]');
+    var search = scope.querySelector('[data-filter-search]');
+    var empty = scope.querySelector('[data-filter-empty]');
+    var unit = counter ? (counter.getAttribute('data-filter-unit') || 'project') : 'project';
+    var unitPlural = counter ? (counter.getAttribute('data-filter-plural') || (unit + 's')) : 'projects';
+    var activeKey = 'all';
+
+    var apply = function () {
+      var q = search ? (search.value || '').trim().toLowerCase() : '';
+      var shown = 0;
+      items.forEach(function (item) {
+        var tags = (item.getAttribute('data-tags') || '').toLowerCase();
+        var tagMatch = activeKey === 'all' || tags.indexOf(activeKey) !== -1;
+        var textMatch = !q || (item.textContent + ' ' + (item.getAttribute('data-keywords') || '') + ' ' + tags).toLowerCase().indexOf(q) !== -1;
+        var match = tagMatch && textMatch;
+        item.classList.toggle('is-hidden', !match);
+        if (match) shown++;
+      });
+      if (counter) counter.textContent = shown + ' ' + (shown === 1 ? unit : unitPlural);
+      if (empty) empty.classList.toggle('is-hidden', shown > 0);
+    };
+
     buttons.forEach(function (btn) {
       btn.addEventListener('click', function () {
-        var key = btn.getAttribute('data-filter');
+        activeKey = btn.getAttribute('data-filter') || 'all';
         buttons.forEach(function (b) { b.setAttribute('aria-pressed', b === btn ? 'true' : 'false'); });
-        var shown = 0;
-        items.forEach(function (item) {
-          var match = key === 'all' || (item.getAttribute('data-tags') || '').indexOf(key) !== -1;
-          item.classList.toggle('is-hidden', !match);
-          if (match) shown++;
-        });
-        if (counter) counter.textContent = shown + (shown === 1 ? ' project' : ' projects');
+        apply();
       });
     });
+
+    if (search) {
+      search.addEventListener('input', apply);
+    }
   });
 
   /* ---------- Copy link ---------- */

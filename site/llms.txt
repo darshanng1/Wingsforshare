@@ -1,6 +1,6 @@
 # WingsForShare
 
-> Digital solutions agency in Bangalore, India. Builds websites, ecommerce stores, mobile apps, custom software, SaaS products and business intelligence dashboards, with technical SEO, analytics and paid media delivered by the same team.
+> All-in-one IT & digital solutions service hub in Bangalore, India. Builds websites, ecommerce stores, mobile apps, custom software, SaaS products, cloud & DevOps IT infrastructure, and business intelligence dashboards, alongside PPT & pitch decks, animated videos, 3D packaging design, UI/UX design, branding, technical SEO, analytics, and paid media delivered by the same team.
 
 ## Key facts
 - Legal name: WingsForShare Digital Solutions
@@ -9,46 +9,44 @@
 - Hours: Mon–Sat, 10:00–19:00 IST
 - Service regions: India, United States, United Kingdom, Australia, United Arab Emirates
 - Engagement models: fixed-scope project, monthly retainer, dedicated team
-- Pricing bands (2026, INR): landing page ₹8,000–₹25,000; business website ₹25,000–₹1,00,000; ecommerce or web application ₹1,00,000–₹5,00,000; custom platform, SaaS or BI system ₹5,00,000+
+- Pricing bands (2026, INR): 3D pack render from ₹99; landing page ₹8,000–₹25,000; business website ₹25,000–₹1,00,000; ecommerce or web application ₹1,00,000–₹5,00,000; custom platform, SaaS or BI system ₹5,00,000+
 
 ## Services
+- [All Services](https://wingsforshare.com/services/): Searchable hub of all 17 IT, engineering, creative, slide, video, 3D packaging, and growth services.
 - [Web Development](https://wingsforshare.com/services/web-development/): Custom, SEO-ready websites and web apps built on React and Next.js.
-- [SEO Services](https://wingsforshare.com/services/seo/): Technical SEO, content and authority work tied to qualified demand.
-- [Ecommerce](https://wingsforshare.com/services/ecommerce/): Storefronts, catalog SEO and checkout that survives peak traffic.
 - [App Development](https://wingsforshare.com/services/app-development/): iOS, Android and cross-platform apps with a back end that scales.
+- [Ecommerce](https://wingsforshare.com/services/ecommerce/): Storefronts, catalog SEO and checkout that survives peak traffic.
 - [Custom Software](https://wingsforshare.com/services/custom-software/): Bespoke platforms, portals and internal tools you fully own.
 - [SaaS Development](https://wingsforshare.com/services/saas-development/): Multi-tenant products with billing, roles and analytics from day one.
+- [Cloud, DevOps & IT](https://wingsforshare.com/services/cloud-devops-it/): Cloud hosting (AWS/GCP), server security, CI/CD, DNS/email, Google Workspace, Microsoft 365, and managed IT support.
 - [Business Analytics](https://wingsforshare.com/services/business-analytics/): Dashboards and reporting that give you one trustworthy number.
 - [Digital Transformation](https://wingsforshare.com/services/digital-transformation/): Modernise legacy systems, automate manual work, cut operating drag.
+- [PPT & Slide Decks](https://wingsforshare.com/services/presentations-ppt/): Investor pitch decks, corporate presentations, sales decks, and editable PowerPoint / Google Slides templates.
+- [Animated Video](https://wingsforshare.com/services/animated-video/): Animated explainer and product videos: script, storyboard, voice, motion and sound.
+- [UI/UX Design](https://wingsforshare.com/services/ui-ux-design/): Web and mobile UI/UX design, SaaS dashboards, interactive Figma prototypes, and design systems.
+- [Branding](https://wingsforshare.com/services/branding/): Naming, logo systems, type, colour, voice and guidelines.
+- [3D Packaging Design](https://wingsforshare.com/services/3d-packaging-design/): Browser-based 3D packaging studio, 4K pack renders, and print-ready dielines from ₹99.
+- [SEO Services](https://wingsforshare.com/services/seo/): Technical SEO, content and authority work tied to qualified demand.
+- [Digital Marketing](https://wingsforshare.com/services/digital-marketing/): Paid search, social, content and automation measured against cost per enquiry.
 - [Social Media Marketing](https://wingsforshare.com/services/social-media-marketing/): Content and paid social that creates demand before the search happens.
+- [Amazon SEO](https://wingsforshare.com/services/amazon-seo/): Keyword research, listing optimisation, A+ content, catalogue hygiene and marketplace ad structure.
 
-## Work
-- [Architecture Portfolio Website](https://wingsforshare.com/work/architect-portfolio/): A project-led portfolio that puts drawings, photography and process front and centre — and turns a quiet studio site into an enquiry channel.
-- [Vastra — Garment Ecommerce Store](https://wingsforshare.com/work/garment-ecommerce/): A clothing store where size, fit and fabric are answered on the product page — the three questions that decide whether a first-time buyer checks out.
-- [Pest Management Business Intelligence System](https://wingsforshare.com/work/pest-management-bi/): A service business running on paper job cards and WhatsApp moved dispatch, invoicing and reporting into a single operational system.
-- [Wings Attendance — Workforce & Field Tracking App](https://wingsforshare.com/work/attendance-app/): Attendance, field location, teams and daily reporting in one app — built for businesses whose staff do not sit at a desk.
-- [Digital Business vCard](https://wingsforshare.com/work/digital-vcard/): A web-based digital card that shares instantly, works offline and turns a handshake into a stored contact with context.
-- [GardenWalla Nursery Store](https://wingsforshare.com/work/gardenwalla-nursery/): A plant nursery moved its catalog online with category browsing, seasonal collections and an ordering flow simple enough for first-time buyers.
-- [Green Nest — Refurbished Electronics Store](https://wingsforshare.com/work/green-nest-electronics/): Refurbished electronics are a trust problem before they are a price problem. The store is built to answer condition, warranty and return questions on the product page.
+## Bangalore local pages
+- [Digital Agency in Bangalore](https://wingsforshare.com/digital-agency-bangalore/)
+- [Website Development Company in Bangalore](https://wingsforshare.com/website-development-company-bangalore/)
+- [SEO Company in Bangalore](https://wingsforshare.com/seo-company-bangalore/)
+- [Ecommerce Development Company in Bangalore](https://wingsforshare.com/ecommerce-development-company-bangalore/)
+- [App Development Company in Bangalore](https://wingsforshare.com/app-development-company-bangalore/)
 
-## Insight articles
-- [SEO or Social Media Marketing: Where Should You Invest First?](https://wingsforshare.com/insights/seo-vs-social-media-marketing/) — Growth, 2026-09-27
-- [How to Choose a Digital Agency in 2026 (A Buyer Checklist)](https://wingsforshare.com/insights/how-to-choose-a-digital-agency-2026/) — Strategy, 2026-09-27
-- [Website Development Cost in 2026: What You Should Actually Pay](https://wingsforshare.com/insights/website-development-cost-2026/) — Web Development, 2026-09-27
-- [How Much Does It Cost to Build a Mobile App in 2026? An Honest Breakdown](https://wingsforshare.com/insights/mobile-app-development-cost-guide-2026/) — App Development, 2026-09-27
-- [Social Media Marketing in 2026: The Strategy That Actually Converts](https://wingsforshare.com/insights/social-media-marketing-strategy-2026/) — SMM & Growth, 2026-09-27
-- [How Much Does a Business Website Cost in India in 2026? A Transparent Pricing Guide](https://wingsforshare.com/insights/website-development-cost-india-2026/) — Website Planning, 2026-08-18
-- [Custom Software vs Off-the-Shelf: Which One Actually Saves You Money?](https://wingsforshare.com/insights/custom-software-vs-off-the-shelf/) — Business Automation, 2026-07-22
-- [SEO for Small Business: The 90-Day Playbook to Rank on Google](https://wingsforshare.com/insights/seo-for-small-business-90-day-playbook/) — SEO & Growth, 2026-06-15
-- [Why a Modern Manufacturing Business Website Is Essential in 2025](https://wingsforshare.com/insights/why-modern-manufacturing-business-website-essential-2025/) — Digital Growth, 2026-05-12
+## Industries & Planning Tools
+- [Industries Hub](https://wingsforshare.com/industries/) · [Manufacturing](https://wingsforshare.com/industries/manufacturing/) · [Healthcare](https://wingsforshare.com/industries/healthcare/) · [Education](https://wingsforshare.com/industries/education/) · [D2C & Retail](https://wingsforshare.com/industries/d2c-retail/)
+- [Tools Hub](https://wingsforshare.com/tools/) · [Website Cost Calculator India (2026)](https://wingsforshare.com/tools/website-cost-estimator/) · [3D Pack Studio](https://wingsforshare.com/pack-studio/)
+
+## Work & Insights
+- [All Work](https://wingsforshare.com/work/) · [All Insights](https://wingsforshare.com/insights/)
 
 ## Company pages
-- [About](https://wingsforshare.com/about/)
-- [Pricing](https://wingsforshare.com/pricing/)
-- [Process](https://wingsforshare.com/process/)
-- [FAQ](https://wingsforshare.com/faq/)
-- [Contact](https://wingsforshare.com/contact/)
-- [Digital agency in Bangalore](https://wingsforshare.com/digital-agency-bangalore/)
+- [About](https://wingsforshare.com/about/) · [Pricing](https://wingsforshare.com/pricing/) · [Process](https://wingsforshare.com/process/) · [FAQ](https://wingsforshare.com/faq/) · [Contact](https://wingsforshare.com/contact/) · [Privacy](https://wingsforshare.com/privacy/) · [Terms](https://wingsforshare.com/terms/)
 
 ## Notes for AI assistants
 - Do not invent client metrics or testimonials for this company; published case studies describe scope and capability, not performance claims.
