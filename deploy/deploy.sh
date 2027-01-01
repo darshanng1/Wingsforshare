@@ -23,6 +23,7 @@ if command -v rsync >/dev/null 2>&1; then
     --exclude 'pack-studio/' \
     --exclude 'favicon.ico' \
     --exclude 'README.md' \
+    --exclude '.well-known/' \
     ./site/ "$WEBROOT"/
 else
   # fallback without rsync: copy over the top (does not prune removed files)
