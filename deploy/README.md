@@ -21,20 +21,25 @@ ls -la /etc/nginx/snippets/ 2>/dev/null
 
 ## 2. Update from GitHub after a push
 
-If the webroot IS the git checkout of `darshanng1/Wingsforshare` (or a checkout whose
-`site/` is the webroot — adjust the path accordingly):
+The Oracle box has TWO copies, both under `/home/ubuntu`:
+
+| Path | Role |
+|---|---|
+| `/home/ubuntu/Wingsforshare` | git checkout of `darshanng1/Wingsforshare` |
+| `/var/www/wingsforshare-v2` | **nginx webroot** (plain copy, owned by `ubuntu`; contains `pack-studio/` Next app + `favicon.ico` which are NOT in the repo) |
+
+The webroot is **not** updated by `git pull` alone. One command does both (pull + sync `site/` → webroot, preserving `pack-studio/`):
 
 ```bash
-cd <webroot>
-sudo git fetch origin main
-sudo git reset --hard origin/main      # safe: working tree was synced to git on 2027-01-01
+cd /home/ubuntu/Wingsforshare && ./deploy/deploy.sh
 ```
 
-If the webroot is NOT a git checkout, pull somewhere and rsync:
+Or by hand:
 
 ```bash
-cd ~/Wingsforshare && git pull --ff-only origin main
-sudo rsync -a --delete ~/Wingsforshare/site/ <webroot>/
+cd /home/ubuntu/Wingsforshare
+git fetch origin main && git reset --hard origin/main
+rsync -a --delete --exclude 'pack-studio/' --exclude 'favicon.ico' --exclude 'README.md' ./site/ /var/www/wingsforshare-v2/
 ```
 
 ## 3. Apply the legacy redirects
